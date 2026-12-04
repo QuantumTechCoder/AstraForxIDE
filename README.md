@@ -3,7 +3,7 @@
 
   # AstraForxIDE
 
-  **Ultra-lightweight, native-speed AI code editor built with Rust, Tauri v2, SolidJS, and CodeMirror 6.**
+  **Ultra-lightweight, visually refined, and deeply configurable native IDE built with Rust, Tauri v2, SolidJS, and CodeMirror 6.**
 
   [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
   [![Architecture Plan](https://img.shields.io/badge/Roadmap-PLAN1.md-00D8FF.svg)](PLAN1.md)
@@ -15,14 +15,19 @@
 
 ## Why AstraForxIDE?
 
-Modern AI IDEs ship an entire Chromium + Node runtime, routinely consuming **500 MB–1.5 GB of RAM** at idle. **AstraForxIDE** targets full 1:1 visual and functional parity with modern AI editors while keeping native resource usage minimal:
+Modern IDEs ship an entire Chromium + Node runtime, routinely consuming **500 MB–1.5 GB of RAM** at idle. **AstraForxIDE** focuses on two core pillars—with modular AI built cleanly as an optional side feature:
+
+1. **Ultra-Lightweight Native Speed**: ~10–15 MB installer, < 80 MB idle RAM, and < 200 ms cold start.
+2. **Visual Beauty & Full Configurability**: A pixel-crisp, modern interface with 1:1 polish, customizable themes, layouts, keymaps, typography, and modular panels—tailored to your exact workflow.
+3. **Optional AI Side Feature**: Universal BYOK + 1-click hardware-aware local Ollama, with zero overhead when not in use.
 
 | Metric | Target |
 | :--- | :--- |
 | **Installer Size** | ~10–15 MB (OS WebView, zero bundled Chromium) |
 | **Idle Memory** | < 80 MB RAM |
 | **Cold Start** | < 200 ms |
-| **AI Providers** | Universal BYOK + 1-Click Local Ollama |
+| **Customization** | Themes, keybindings, layouts, fonts, and panel presets |
+| **AI (Optional)** | Universal BYOK + 1-Click Local Ollama |
 
 ---
 

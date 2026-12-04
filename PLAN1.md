@@ -1,17 +1,16 @@
 # AstraForxIDE — Architecture & Roadmap (Plan 1)
 
-**AstraForxIDE** is an ultra-lightweight, native-speed AI code editor engineered to deliver full 1:1 visual and functional parity with modern AI IDEs (Cursor, Antigravity) at a fraction of their memory and disk footprint.
+**AstraForxIDE** is an ultra-lightweight, native-speed IDE engineered to deliver a visually refined, deeply configurable editing experience—matching modern IDEs (Cursor, Antigravity) 1:1 in polish at a fraction of their memory and disk footprint, with modular AI included as an optional side feature.
 
 ---
 
 ## Core Design Targets
 
-| Metric | Target |
+| Metric / Pillar | Target |
 | :--- | :--- |
-| **Installer Size** | ~10–15 MB |
-| **Idle Memory** | < 80 MB RAM |
-| **Cold Start** | < 200 ms |
-| **AI Support** | Universal BYOK + 1-Click Local Ollama |
+| **1. Footprint & Speed** | ~10–15 MB installer · < 80 MB idle RAM · < 200 ms cold start |
+| **2. Visual UI & Configurability** | Pixel-crisp modern UI, full theme/layout/keymap/CSS token customization |
+| **3. Optional AI Side Feature** | Universal BYOK + 1-Click Local Ollama (zero overhead when disabled) |
 
 ---
 
